@@ -7,5 +7,10 @@ public class SolarSystem {
         BB.Stars="10";
         BB.Sun="1";
         System.out.println("Solar System is ready");
+
+        FeatureSun Xros=new FeatureSun();
+        Xros.Temp="34324kj";
+        Xros.Color="Green";
+        Xros.Radius="3423423424miles";
     }
 }
