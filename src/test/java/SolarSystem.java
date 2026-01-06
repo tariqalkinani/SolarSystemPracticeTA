@@ -12,5 +12,9 @@ public class SolarSystem {
         Xros.Temp="34324kj";
         Xros.Color="Green";
         Xros.Radius="3423423424miles";
+
+        Planet2 Dros=new Planet2();
+        Dros.Color="Black";
+        Dros.Radius="32432434miles";
     }
 }
